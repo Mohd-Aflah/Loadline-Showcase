@@ -71,6 +71,8 @@ The operator is still slightly better: Loadline was closer on 161 of the 358 day
 
 ## Documentation
 
+Read the [research paper](https://loadline.aflah.xyz/docs/paper): question, method, data, results, failures and references.
+
 The full documentation is on the website: [overview](https://loadline.aflah.xyz/docs/overview), [architecture](https://loadline.aflah.xyz/docs/architecture), [data](https://loadline.aflah.xyz/docs/data), [the model](https://loadline.aflah.xyz/docs/model), [evaluation](https://loadline.aflah.xyz/docs/evaluation), [life cycle and drift](https://loadline.aflah.xyz/docs/lifecycle), [API](https://loadline.aflah.xyz/docs/api), [operations](https://loadline.aflah.xyz/docs/operations) and [limits and licences](https://loadline.aflah.xyz/docs/limits).
 
 <div align="center">
