@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-label="Data flows into the daily run on GitHub Actions, which writes files to git. Cloudflare Pages builds the website and the API from these files." font-family="'Public Sans Variable','Public Sans',system-ui,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#51606c"/></marker></defs>
+<rect width="960" height="470" rx="12" fill="#f2f5f7"/>
+<g fill="none" stroke="#51606c" stroke-width="1.6" marker-end="url(#a)">
+<path d="M212 96H262"/><path d="M212 176H262"/><path d="M212 256H262"/>
+<path d="M668 176H718"/><path d="M818 262V312"/><path d="M718 372H668"/>
+</g>
+<g fill="#fff" stroke="#d3dbe1">
+<rect x="24" y="62" width="188" height="68" rx="8"/><rect x="24" y="142" width="188" height="68" rx="8"/><rect x="24" y="222" width="188" height="68" rx="8"/>
+<rect x="718" y="62" width="200" height="200" rx="8"/><rect x="718" y="314" width="200" height="118" rx="8"/><rect x="262" y="314" width="406" height="118" rx="8"/>
+</g>
+<rect x="262" y="62" width="406" height="228" rx="8" fill="#dfeaf7" stroke="#1f5fa8" stroke-width="1.6"/>
+<g fill="#17232d" font-size="14" font-weight="650">
+<text x="24" y="42">Open data</text><text x="262" y="42">Every morning, GitHub Actions</text><text x="718" y="42">Files in git</text>
+<text x="40" y="92">Demand</text><text x="40" y="172">Operator's forecast</text><text x="40" y="252">Weather forecast</text>
+<text x="734" y="336">Cloudflare Pages</text><text x="278" y="342">What people use</text>
+</g>
+<g fill="#51606c" font-size="12.5">
+<text x="40" y="112">NESO, up to 07:00 today</text><text x="40" y="192">NESO, only to compare</text><text x="40" y="272">Open-Meteo, eight cities</text>
+<text x="734" y="358">Builds site and API when</text><text x="734" y="376">main changes. The model</text><text x="734" y="394">runs in TypeScript here.</text>
+<text x="278" y="368">Forecast and track record for every day</text><text x="278" y="388">What-if tool with the live model in the browser</text><text x="278" y="408">Open API: forecast, accuracy, scenario, models, health</text>
+</g>
+<g font-size="13" fill="#17232d">
+<g fill="#fff" stroke="#a9bfd8"><rect x="278" y="78" width="180" height="42" rx="6"/><rect x="472" y="78" width="180" height="42" rx="6"/><rect x="278" y="132" width="180" height="42" rx="6"/><rect x="472" y="132" width="180" height="42" rx="6"/><rect x="278" y="186" width="180" height="42" rx="6"/><rect x="472" y="186" width="180" height="42" rx="6"/></g>
+<text x="290" y="104">1. Score finished days</text><text x="484" y="104">2. Check for drift</text><text x="290" y="158">3. Decide the trial</text><text x="484" y="158">4. Train when needed</text><text x="290" y="212">5. Forecast tomorrow</text><text x="484" y="212">6. Compare both models</text>
+<text x="278" y="260" fill="#51606c">If step 6 finds a difference above 1 MW, nothing is published.</text>
+</g>
+<g font-size="13.5" fill="#17232d"><text x="734" y="92">data, by year</text><text x="734" y="122">forecasts, one per day</text><text x="734" y="152">models, with registry</text><text x="734" y="182">state: scores, drift</text></g>
+<text x="734" y="214" font-size="12.5" fill="#51606c">Each commit has a time, so</text><text x="734" y="232" font-size="12.5" fill="#51606c">no forecast can change later.</text>
+</svg>
