@@ -9,6 +9,10 @@
 
 No account needed. Works on desktop and phone, in light and dark.
 
+For people who want to see a complete machine-learning system in daily use, and for students of forecasting.
+
+This repository is a showcase. The source code is private.
+
 </div>
 
 ---
